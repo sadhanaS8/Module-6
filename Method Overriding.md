@@ -15,11 +15,27 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
-<img width="498" height="368" alt="Screenshot 2026-12-10 113209" src="https://github.com/user-attachments/assets/dbf6ecf2-210b-47df-af06-132ce5ebb7b7" />
+```
+class Fish:
+    def type(self):
+        print("fish")
+
+
+class Shark(Fish):
+    def type(self):
+        print("shark")
+
+
+obj_goldfish = Fish()
+obj_hammerhead = Shark()
+
+for i in (obj_goldfish, obj_hammerhead):
+    i.type()
+```
 
 ## OUTPUT
 
-<img width="250" height="107" alt="Screenshot 2026-12-10 113214" src="https://github.com/user-attachments/assets/96a683c6-abc0-471f-9267-ac021cda401f" />
+<img width="1540" height="1090" alt="polymorphism_output" src="https://github.com/user-attachments/assets/01a6002e-4ace-4526-9215-59e6e195b331" />
 
 ## RESULT
 Thus, the Python program to demonstrate method overriding using the Fish and Shark classes was written and executed successfully, and the output was verified.
